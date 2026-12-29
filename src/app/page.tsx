@@ -23,13 +23,13 @@ export default function HomePage() {
   const letIntroduceMe = `
     Graduate in Computer Science and Cyber Security with a strong passion for technology and software development. 
     Experienced in designing, developing, and maintaining modern web applications, 
-    with a solid background in full-stack development and enterprise solutions.
+    with a solid background in full-stack development and Identity & Access Management for enterprise clients.
     Skilled in building scalable and user-focused digital products, ranging from customer-facing platforms to complex business applications. 
     Strong interest in problem solving, system architecture, and delivering reliable solutions that create real business value.
   `;
   const whereIComeFrom = "Europe/Milan";
   const languages = ["English", "Italiano"];
-  const role = "Fullstack Developer";
+  const role = "Full-Stack Developer · Identity & Access Management";
 
   const professionalExperiences: Experience[] = [
     {
@@ -43,7 +43,7 @@ export default function HomePage() {
           description: (
             <>
               <p>
-                <span>BMW Group</span>
+                <span>Automotive group</span>
                 {": "}
                 <span>One Identity Manager Customization and Integration</span>
               </p>
@@ -60,9 +60,9 @@ export default function HomePage() {
                   integrate external systems.
                 </li>
                 <li>
-                  Managed the complete versioning strategy between BMW&apos;s
-                  custom project codebase and the vendor&apos;s official
-                  releases through upstream synchronization, ensuring
+                  Managed the complete versioning strategy between the
+                  client&apos;s custom project codebase and the vendor&apos;s
+                  official releases through upstream synchronization, ensuring
                   maintainability, smooth upgrades, and controlled delivery of
                   custom developments.
                 </li>
@@ -74,7 +74,7 @@ export default function HomePage() {
           description: (
             <>
               <p>
-                <span>NEXI Group</span>
+                <span>Digital payments company</span>
                 {": "}
                 <span>Development and Management of a Custom IAM</span>
               </p>
@@ -89,6 +89,101 @@ export default function HomePage() {
                   responsive user experience, while backend services were
                   implemented with Spring Boot to ensure scalability,
                   reliability, and seamless integration with enterprise systems.
+                </li>
+              </ul>
+            </>
+          ),
+        },
+        {
+          description: (
+            <>
+              <p>
+                <span>Banking group</span>
+                {": "}
+                <span>Access Management Portal</span>
+              </p>
+              <ul>
+                <li>
+                  Built most of the frontend of an internal portal for managing
+                  application access and profiling rules, using Angular 17
+                  micro-frontends with Module Federation.
+                </li>
+                <li>
+                  Developed role-based pages, bulk rule import, edit locking,
+                  server-side pagination and data exports.
+                </li>
+              </ul>
+            </>
+          ),
+        },
+        {
+          description: (
+            <>
+              <p>
+                <span>Consumer credit company</span>
+                {": "}
+                <span>Provisioning Management Tool</span>
+              </p>
+              <ul>
+                <li>
+                  Split the admin interface out of a large legacy Angular
+                  application into a standalone app, removing unused modules and
+                  enabling strict template checks.
+                </li>
+                <li>
+                  Extended the Java backend to terminate active sessions and
+                  revoke OAuth grants after a password reset.
+                </li>
+              </ul>
+            </>
+          ),
+        },
+        {
+          description: (
+            <>
+              <p>
+                <span>Luxury fashion group</span>
+                {": "}
+                <span>One Identity Manager Extension</span>
+              </p>
+              <ul>
+                <li>
+                  Built a custom Angular module and C# APIs to manage store
+                  assignments and SAP roles for retail staff.
+                </li>
+              </ul>
+            </>
+          ),
+        },
+        {
+          description: (
+            <>
+              <p>
+                <span>Telecom infrastructure company</span>
+                {": "}
+                <span>Identity Portal Customization</span>
+              </p>
+              <ul>
+                <li>
+                  Customized and rebranded the One Identity Manager Angular
+                  portal, porting existing customizations to a newer version.
+                </li>
+              </ul>
+            </>
+          ),
+        },
+        {
+          description: (
+            <>
+              <p>
+                <span>Insurance group</span>
+                {": "}
+                <span>Agency Collaborator Management</span>
+              </p>
+              <ul>
+                <li>
+                  Fixed issues and updated authorization rules across an Angular
+                  and Java application.
                 </li>
               </ul>
             </>
@@ -449,7 +544,7 @@ reduced user drop-off rates. Designed with React and backend services using Node
       },
       {
         name: "Angular",
-        level: "Advenced",
+        level: "Advanced",
       },
     ],
     "Backend Development": [
@@ -461,11 +556,11 @@ reduced user drop-off rates. Designed with React and backend services using Node
         name: "PHP",
         level: "Highly specialised",
       },
-      { name: ".NET", level: "Advenced" },
-      { name: "Spring Boot", level: "Advenced" },
-      { name: "Django", level: "Advenced" },
-      { name: "Flask", level: "Advenced" },
-      { name: "Python", level: "Advenced" },
+      { name: ".NET", level: "Advanced" },
+      { name: "Spring Boot", level: "Advanced" },
+      { name: "Django", level: "Advanced" },
+      { name: "Flask", level: "Advanced" },
+      { name: "Python", level: "Advanced" },
     ],
     "Databases & ORM": [
       {
@@ -494,24 +589,24 @@ reduced user drop-off rates. Designed with React and backend services using Node
     "App Development": [
       {
         name: "React native",
-        level: "Advenced",
+        level: "Advanced",
       },
-      { name: "Dart", level: "Advenced" },
-      { name: "Expo Go", level: "Advenced" },
-      { name: "Flutter", level: "Advenced" },
+      { name: "Dart", level: "Advanced" },
+      { name: "Expo Go", level: "Advanced" },
+      { name: "Flutter", level: "Advanced" },
     ],
     "DevOps & Infrastructure": [
       {
         name: "Docker",
-        level: "Advenced",
+        level: "Advanced",
       },
       {
         name: "Kubernetes",
-        level: "Advenced",
+        level: "Advanced",
       },
       {
         name: "Linux: Ubuntu Server",
-        level: "Advenced",
+        level: "Advanced",
       },
     ],
     "Security Tools": [
@@ -521,9 +616,9 @@ reduced user drop-off rates. Designed with React and backend services using Node
       },
       {
         name: "OWASP MASVS / MASTG",
-        level: "Advenced",
+        level: "Advanced",
       },
-      { name: "OpenSSL", level: "Advenced" },
+      { name: "OpenSSL", level: "Advanced" },
       { name: "ZAP", level: "Intermediate" },
       { name: "AndroidTamer", level: "Intermediate" },
       { name: "Genymotion", level: "Intermediate" },
@@ -535,7 +630,7 @@ reduced user drop-off rates. Designed with React and backend services using Node
     "Identity & Access Management": [
       {
         name: "One Identity",
-        level: "Intermediate",
+        level: "Advanced",
       },
     ],
   };

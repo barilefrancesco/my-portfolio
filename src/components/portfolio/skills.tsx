@@ -48,7 +48,7 @@ function Skill({ skill }: { skill: Skill }) {
       className={cn(
         "w-fit",
         skill.level === "Highly specialised" && colorHighlySpecialised,
-        skill.level === "Advenced" && colorAdvanced,
+        skill.level === "Advanced" && colorAdvanced,
         skill.level === "Intermediate" && colorIntermediate,
       )}
     >
